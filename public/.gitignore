@@ -1,1 +1,6 @@
-uploads
+# User uploads stay out of git, except the default branding images.
+uploads/*
+!uploads/settings/
+uploads/settings/*
+!uploads/settings/logo.png
+!uploads/settings/favicon.png
