@@ -8,7 +8,7 @@ ob_start();
  * @author   Taylor Otwell <taylor@laravel.com>
  */
 define('LARAVEL_START', microtime(true));
-const INFIX_APP = 'InfixEdu School Management System';
+const INFIX_APP = 'The Educare';
 
 if (! extension_loaded('ionCube Loader') && file_exists($ioncube = __DIR__.'/vendor/spondonit/service/resources/ioncube.php')) {
     require $ioncube;
