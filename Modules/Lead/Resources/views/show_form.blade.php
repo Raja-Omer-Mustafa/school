@@ -49,12 +49,12 @@ if (empty($login_background)) {
     <title>{{ @$setting->school_name ? @$setting->school_name : 'Infix Edu ERP' }}
         | @lang('student.student_registration') </title>
     <meta name="_token" content="{!! csrf_token() !!}"/>
-    <link rel="stylesheet" href="{{ url('/') }}/public/backEnd/vendors/css/bootstrap.css"/>
-    <link rel="stylesheet" href="{{ url('/') }}/public/backEnd/vendors/css/themify-icons.css"/>
+    <link rel="stylesheet" href="{{ asset('public/backEnd/vendors/css/bootstrap.css') }}"/>
+    <link rel="stylesheet" href="{{ asset('public/backEnd/vendors/css/themify-icons.css') }}"/>
     <link rel="stylesheet" href="{{ url('/public/') }}/landing/css/toastr.css">
-    <link rel="stylesheet" href="{{ url('/') }}/public/backEnd/vendors/css/nice-select.css"/>
-    <link rel="stylesheet" href="{{ url('/') }}/public/backEnd/vendors/js/select2/select2.css"/>
-    <link rel="stylesheet" href="{{ url('/') }}/public/backEnd/vendors/css/fastselect.min.css"/>
+    <link rel="stylesheet" href="{{ asset('public/backEnd/vendors/css/nice-select.css') }}"/>
+    <link rel="stylesheet" href="{{ asset('public/backEnd/vendors/js/select2/select2.css') }}"/>
+    <link rel="stylesheet" href="{{ asset('public/backEnd/vendors/css/fastselect.min.css') }}"/>
     <link rel="stylesheet" href="{{ url('public/backEnd/') }}/vendors/css/toastr.min.css"/>
     <link rel="stylesheet" href="{{ url('public/backEnd/') }}/vendors/css/bootstrap-datepicker.min.css"/>
     <link rel="stylesheet" href="{{ url('public/backEnd/') }}/vendors/css/bootstrap-datetimepicker.min.css"/>

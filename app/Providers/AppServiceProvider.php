@@ -33,6 +33,22 @@ class AppServiceProvider extends ServiceProvider
     {
         $this->app->singleton(FileUploadServiceInterface::class, FileUploadService::class);
 
+        // Same construction as Laravel's RoutingServiceProvider, but with a
+        // generator that honours config('app.public_url'). Its extend()
+        // callbacks (session/key resolvers, route rebinding) still apply.
+        $this->app->singleton('url', function ($app) {
+            $routes = $app['router']->getRoutes();
+            $app->instance('routes', $routes);
+
+            return new \App\Support\PublicUrlGenerator(
+                $routes,
+                $app->rebinding('request', function ($app, $request) {
+                    $app['url']->setRequest($request);
+                }),
+                $app['config']['app.asset_url']
+            );
+        });
+
         if (! class_exists('App\\ApiBaseMethod', false)) {
             class_alias(\App\Models\ApiBaseMethod::class, 'App\\ApiBaseMethod');
         }
