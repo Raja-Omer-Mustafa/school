@@ -62,6 +62,22 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Public Assets URL
+    |--------------------------------------------------------------------------
+    |
+    | Views reference assets as asset('public/...') because the app is built
+    | to be served from the project root. Set PUBLIC_URL to the URL that maps
+    | to the public/ directory and every 'public/...' URL is rewritten to it:
+    |
+    |   served from project root (Apache, php -S -t .): leave empty
+    |   served from public/ (php artisan serve):        PUBLIC_URL=http://127.0.0.1:8000
+    |
+    */
+
+    'public_url' => env('PUBLIC_URL'),
+
+    /*
+    |--------------------------------------------------------------------------
     | Application Timezone
     |--------------------------------------------------------------------------
     |

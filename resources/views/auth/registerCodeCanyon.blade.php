@@ -15,8 +15,8 @@ $ttl_rtl = $setting->ttl_rtl;
     <link rel="stylesheet" href="{{assetPath('public/backEnd/login2')}}/themify-icons.css">
 
 
-    <link rel="stylesheet" href="{{url('/')}}/public/backEnd/vendors/css/nice-select.css" />
-    <link rel="stylesheet" href="{{url('/')}}/public/backEnd/vendors/js/select2/select2.css" />
+    <link rel="stylesheet" href="{{ asset('public/backEnd/vendors/css/nice-select.css') }}" />
+    <link rel="stylesheet" href="{{ asset('public/backEnd/vendors/js/select2/select2.css') }}" />
 
 
 

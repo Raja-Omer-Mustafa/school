@@ -30,8 +30,8 @@
     <link rel="stylesheet" href="{{ assetPath('public/backEnd/') }}/vendors/css/bootstrap.css"/>
     <link rel="stylesheet" href="{{ assetPath('public/backEnd/') }}/vendors/css/themify-icons.css"/>
 
-    <link rel="stylesheet" href="{{ url('/') }}/public/backEnd/vendors/css/nice-select.css"/>
-    <link rel="stylesheet" href="{{ url('/') }}/public/backEnd/vendors/js/select2/select2.css"/>
+    <link rel="stylesheet" href="{{ asset('public/backEnd/vendors/css/nice-select.css') }}"/>
+    <link rel="stylesheet" href="{{ asset('public/backEnd/vendors/js/select2/select2.css') }}"/>
 
     <link rel="stylesheet" href="{{ assetPath('public/backEnd/') }}/vendors/css/toastr.min.css"/>
     <link rel="stylesheet" href="{{ assetPath('public/frontend/') }}/css/{{ activeStyle()->path_main_style }}"/>
@@ -247,7 +247,7 @@
 <script src="{{ assetPath('public/backEnd/') }}/vendors/js/jquery-3.2.1.min.js"></script>
 <script src="{{ assetPath('public/backEnd/') }}/vendors/js/popper.js"></script>
 <script src="{{ assetPath('public/backEnd/') }}/vendors/js/bootstrap.min.js"></script>
-<script src="{{ url('/') }}/public/backEnd/vendors/js/nice-select.min.js"></script>
+<script src="{{ asset('public/backEnd/vendors/js/nice-select.min.js') }}"></script>
 <script src="{{ assetPath('public/backEnd/') }}/js/login.js"></script>
 <script type="text/javascript" src="{{ assetPath('public/backEnd/') }}/vendors/js/toastr.min.js"></script>
 

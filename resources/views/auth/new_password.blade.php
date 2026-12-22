@@ -30,8 +30,8 @@
     <link rel="stylesheet" href="{{ assetPath('public/backEnd/') }}/vendors/css/bootstrap.css"/>
     <link rel="stylesheet" href="{{ assetPath('public/backEnd/') }}/vendors/css/themify-icons.css"/>
 
-    <link rel="stylesheet" href="{{ url('/') }}/public/backEnd/vendors/css/nice-select.css"/>
-    <link rel="stylesheet" href="{{ url('/') }}/public/backEnd/vendors/js/select2/select2.css"/>
+    <link rel="stylesheet" href="{{ asset('public/backEnd/vendors/css/nice-select.css') }}"/>
+    <link rel="stylesheet" href="{{ asset('public/backEnd/vendors/js/select2/select2.css') }}"/>
 
     <link rel="stylesheet" href="{{ assetPath('public/backEnd/') }}/vendors/css/toastr.min.css"/>
     <link rel="stylesheet" href="{{ assetPath('public/frontend/') }}/css/{{ activeStyle()->path_main_style }}"/>
